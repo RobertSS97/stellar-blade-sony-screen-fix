@@ -25,7 +25,7 @@ real: 2 nucleos / 4 threads -> informado ao jogo: 4 nucleos fisicos / 4 threads
 
 - **Processador com 4 núcleos ou mais:** o fix não faz nada; a causa do travamento é outra.
 - **UE4SS:** também usa uma `dwmapi.dll` nessa pasta. Não substitua; os dois não funcionam juntos.
-- **Antivírus:** pode dar alerta falso, porque a DLL não é assinada e intercepta funções do Windows. Se preferir, compile você mesmo.
+- **Antivírus:** pode dar alerta falso, porque a DLL não é assinada e intercepta funções do Windows.
 - **Desempenho:** o processador continua o mesmo, então pode haver travadinhas.
 - **Testes:** confirmado em um PC com Windows. Pode não funcionar em todos.
 
@@ -45,10 +45,6 @@ ntdll=1
 
 A DLL é carregada pelo jogo no lugar da `dwmapi.dll` e repassa as chamadas para a original do Windows. Com o [MinHook](https://github.com/TsudaKageyu/minhook), ela altera, só dentro do processo do jogo, as respostas sobre a CPU nas funções comuns do Windows e na `ntdll`. Não altera a instrução CPUID.
 
-## Compilar
-
-Com `git` e `mingw-w64` instalados: `./build.sh`. O resultado fica em `build/dwmapi.dll`.
-
 ---
 
 ## English
@@ -63,7 +59,7 @@ To uninstall, delete `dwmapi.dll`, `nucleos_fake.log` and `nucleos_fake.ini`.
 
 - Does nothing on CPUs with 4 or more cores.
 - Conflicts with UE4SS, which uses the same DLL name. Don't overwrite it.
-- Antivirus software may raise a false positive: the DLL is unsigned and hooks Windows functions. You can build it yourself with `./build.sh`.
+- Antivirus software may raise a false positive: the DLL is unsigned and hooks Windows functions.
 - If the game closes at startup with the fix, create `nucleos_fake.ini` with `[cpu]` and `ntdll=0` on separate lines.
 - Confirmed on one Windows PC so far.
 
