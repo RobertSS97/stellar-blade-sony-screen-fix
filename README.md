@@ -8,7 +8,7 @@ Faz no Windows o mesmo que `WINE_CPU_TOPOLOGY=4:0,1,2,3` faz no Linux (Wine/Prot
 
 ## Instalação
 
-1. Baixe a [`dwmapi.dll`](../../raw/HEAD/dwmapi.dll).
+1. Baixe a [`dwmapi.dll`](../../releases/latest/download/dwmapi.dll).
 2. Na Steam: Stellar Blade > Gerenciar > Explorar arquivos locais.
 3. Copie a DLL para `SB\Binaries\Win64`, onde fica o `SB-Win64-Shipping.exe`. **Não coloque na System32.**
 4. Abra o jogo pela Steam.
@@ -51,7 +51,7 @@ A DLL é carregada pelo jogo no lugar da `dwmapi.dll` e repassa as chamadas para
 
 If **Stellar Blade** freezes on the Sony logo screen right at startup and your CPU has **fewer than 4 physical cores**, this fix may help. It reports 4 physical cores to the game only, without changing Windows or the game files.
 
-1. Download [`dwmapi.dll`](../../raw/HEAD/dwmapi.dll).
+1. Download [`dwmapi.dll`](../../releases/latest/download/dwmapi.dll).
 2. Copy it to `SB\Binaries\Win64`, next to `SB-Win64-Shipping.exe`. **Not to System32.**
 3. Launch the game from Steam. A `nucleos_fake.log` file should appear in the same folder.
 
