@@ -71,4 +71,4 @@ To uninstall, delete `dwmapi.dll`, `nucleos_fake.log` and `nucleos_fake.ini`.
 
 Projeto não oficial, sem vínculo com a Shift Up ou a Sony. / Unofficial, not affiliated with Shift Up or Sony.
 
-Usa o MinHook ([licença](LICENSE-MinHook.txt)).
+Licença [MIT](LICENSE). Usa o MinHook, que tem [licença própria](LICENSE-MinHook.txt).
